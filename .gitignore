@@ -1,0 +1,12 @@
+*.png
+*.jpg
+*.jpeg
+*.ttf
+*.otf
+plasma/fonts/
+plasma/plasmoids/
+*.zip
+*.tar.gz
+
+# Logo utilizado pelo Fastfetch
+!fastfetch/logo.png
