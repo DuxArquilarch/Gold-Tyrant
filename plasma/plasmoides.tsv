@@ -1,0 +1,25 @@
+# id	versao	fonte(aur|store|git|manual)	ref	licenca	no_repo(sim|nao)
+id	versao	fonte	ref	licenca	no_repo
+Date.Urban.kde	0.6	manual	-	GPL-3.0+	nao
+KdeControlStation	2.11.0	manual	-	GPLv3	nao
+Minimal.chaac.weather	3.0	manual	-	GPL-3.0+	nao
+Mono.Launcher	0.6	manual	-	GPL-3.0+	nao
+Plasma.Flex.Hub	0.9.5.5	manual	-	GPL-3.0+	nao
+Rates.Mercurius.Widget	0.5.1	manual	-	GPL-3.0+	nao
+SlateWeather	0.1.1	manual	-	GPL-3.0+	nao
+com.github.zren.commandoutput	14	manual	-	GPL-2.0+	nao
+com.himdek.kde.plasma.overview	1.5	manual	-	GPL-3.0-or-later	nao
+com.ifny75.dynamicisland	1.1.0	manual	-	MIT	nao
+com.manu028.dynamicisland	0.3.0	manual	-	GPL-3.0-or-later	nao
+com.pras.syspeek	2.1.0	manual	-	GPL-2.0+	nao
+desktopnotification	1.0.0	manual	-	MIT	nao
+luisbocanegra.desktop.wallpaper.effects	2.1.1	manual	-	GPL-3.0	nao
+luisbocanegra.panel.colorizer	8.0.0	manual	-	GPL-3.0	nao
+org.kde.netspeedWidget	3.1	manual	-	GPL2	nao
+org.kde.olib.thermalmonitor	0.2.8	manual	-	MIT	nao
+org.kde.plasma.kvitals	3.2.1	manual	-	GPL-3.0	nao
+org.kde.plasma.simplekickoff	2.5	manual	-	GPL-2.0+	nao
+org.kde.windowtitle	0.7.1	manual	-	GPLv2	nao
+org.muddyblack.plasmaAudioVisualizer	3.1.0	manual	-	GPL-3.0-or-later	nao
+org.omar.nothingisland	1.2	manual	-	MIT	nao
+zayron.simple.separator	1.4.4	manual	-	GPL-3.0+	nao

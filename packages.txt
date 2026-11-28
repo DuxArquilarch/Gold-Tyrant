@@ -1,0 +1,3 @@
+pacman:kitty
+pacman:fastfetch
+pacman:kvantum
