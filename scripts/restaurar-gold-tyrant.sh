@@ -193,8 +193,8 @@ mod_plasma() { local f c url
     if [[ -n "$WALL" ]]; then
       safe_wall "$WALL" || return 0
       [[ -f "$WALL" ]] || { fail "--wallpaper não é arquivo: $WALL"; return 0; }
-      url="$WALL"; url="${url//%/%25}"; url="${url// /%20}"
-      c="${c//file:\/\/\/CAMINHO\/DO\/SEU\/WALLPAPER/file://$url}"
+      url="$(python3 -c 'import sys; from urllib.parse import quote; print(quote(sys.argv[1], safe="/"))' "$WALL")" || { fail "falha ao codificar URI do wallpaper"; return 0; }
+      marker="file:///CAMINHO/DO/SEU/WALLPAPER"; c="${c//"$marker"/file://$url}"
     fi
     [[ "$c" != *CAMINHO/DO/SEU/WALLPAPER* ]] || pend "wallpaper: appletsrc tem marcador; use --wallpaper ARQ ou escolha no KDE."
     printf '%s' "$c" > "$TMPD/appletsrc"; inst_file "$TMPD/appletsrc" "$H/.config/plasma-org.kde.plasma.desktop-appletsrc"
