@@ -146,9 +146,16 @@ mod_pacotes() { local f="$REPO/packages.txt" line k n missing_o=() missing_a=()
       "${SUDO[@]}" pacman -S --needed -- "${missing_o[@]}" || fail "pacman -S falhou: ${missing_o[*]}"
     else pend "pacotes oficiais faltando (use --pacotes): ${missing_o[*]}"; fi; fi
   (( ${#missing_a[@]} == 0 )) || pend "pacotes AUR faltando (instale com paru/yay): ${missing_a[*]}"; }
+# Pasta de fonte em que TODO item é ignorável (proprietário/temporário): dispensa has_license.
+# Pasta vazia NÃO é dispensada (cai na checagem normal de licença).
+so_ignoraveis() { local f nm n=0
+  while IFS= read -r -d '' f; do nm="${f##*/}"; n=$((n+1))
+    case "${nm,,}" in times*.ttf|timesnewroman*|*.gt-tmp.*|.uuid) ;; *) return 1 ;; esac
+  done < <(find "$1" ! -type d -print0); (( n > 0 )); }
 mod_fontes() { local d any=0
   [[ -d "$REPO/plasma/fonts" ]] || { warn "plasma/fonts ausente no repo"; return 0; }
   for d in "$REPO"/plasma/fonts/*/; do [[ -d "$d" ]] || continue; d="${d%/}"; any=1
+    so_ignoraveis "$d" && { warn "fonte só com itens ignorados (proprietário/temporário), sem checagem de licença: ${d#"$REPO"/}"; continue; }
     if ! has_license "$d"; then if (( LICOK )); then warn "fonte SEM licença no repo (liberada por --sem-licenca; NÃO publique): ${d#"$REPO"/}"; else fail "fonte SEM texto de licença no repo (recusada; use --sem-licenca só p/ restaurar cópia privada): ${d#"$REPO"/}"; continue; fi; fi
     tree_install "$d" "$H/.local/share/fonts/GoldTyrant/${d##*/}"; done
   (( any )) || warn "nenhuma fonte em plasma/fonts/*/"

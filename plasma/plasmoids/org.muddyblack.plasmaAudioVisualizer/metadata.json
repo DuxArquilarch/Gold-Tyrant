@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "muddyblack",
+                "Email": ""
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Reactive audio visualizer with 16 visualizer styles, 28 built-in presets, a live settings studio, album artwork with glass/liquid card styling, synced lyrics, and MPRIS playback controls.",
+        "Icon": "org.muddyblack.plasmaAudioVisualizer",
+        "Id": "org.muddyblack.plasmaAudioVisualizer",
+        "License": "GPL-3.0-or-later",
+        "Name": "Plasma Audio Visualizer",
+        "Version": "3.1.0",
+        "Website": "https://github.com/Muddyblack/audio-wave-visualizer"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
