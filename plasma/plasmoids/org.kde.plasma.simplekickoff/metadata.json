@@ -7,9 +7,6 @@
             }
         ],
         "Category": "Application Launchers",
-        "ServiceTypes": [
-            "Plasma/Applet"
-        ],
         "EnabledByDefault": true,
         "Name": "Simple Application Launcher",
         "Description": "Search Applications and more",

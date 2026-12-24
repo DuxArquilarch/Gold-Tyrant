@@ -5,7 +5,7 @@
     "source": "~/.config/fastfetch/logo.png",
     "width": 30,
     "height": 21,
-    "padding": { "top": 1, "left": 2, "right": 4 }
+    "padding": { "top": 4, "left": 2, "right": 4 }
   },
   "display": {
     "separator": " :: ",

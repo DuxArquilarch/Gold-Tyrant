@@ -13,14 +13,12 @@
         "Icon": "start-here-kde",
         "EnabledByDefault": true,
         "License": "GPL-3.0+",
-        "ServiceTypes": [
-            "Plasma/Applet"
-        ],
         "Version": "0.6",
         "Website": ""
     },
     "X-Plasma-API-Minimum-Version": "6.0",
-	"X-Plasma-Provides": [
-		"org.kde.plasma.launchermenu"
-	]
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ],
+    "KPackageStructure": "Plasma/Applet"
 }

@@ -33,9 +33,6 @@
 		"Name[uk]": "Станція керування KDE",
 		"Name[zh_Hans]": "KDE 控制中心",
 		"Name[zh_Hant]": "KDE 控制中心",
-		"ServiceTypes": [
-			"Plasma/Applet"
-		],
 		"Version": "2.11.0",
 		"Website": "https://github.com/EliverLara/kde-control-station/tree/plasma6"
 	},

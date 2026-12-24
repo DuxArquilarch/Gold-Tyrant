@@ -3,7 +3,6 @@
 *.jpeg
 *.ttf
 *.otf
-plasma/fonts/
 *.zip
 *.tar.gz
 
@@ -12,3 +11,14 @@ plasma/fonts/
 !plasma/plasmoids/**/*.png
 !plasma/plasmoids/**/*.otf
 !plasma/plasmoids/**/*.ttf
+!plasma/fonts/
+!plasma/fonts/**/
+plasma/fonts/t/
+!plasma/fonts/**/*.ttf
+!plasma/fonts/**/*.otf
+**/.uuid
+__pycache__/
+*.pyc
+!plasma/wallpapers/
+!plasma/wallpapers/*.png
+!plasma/look-and-feel/**

@@ -8,9 +8,6 @@
             }
         ],
         "Category": "Windows and Tasks",
-        "ServiceTypes": [
-            "Plasma/Applet"
-        ],
         "EnabledByDefault": true,
         "Name": "Overview",
         "Description": "Toggle Overview",
