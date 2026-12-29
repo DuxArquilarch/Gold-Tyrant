@@ -133,8 +133,8 @@ ForegroundPositive=39,174,96
 ForegroundVisited=155,89,182
 
 [General]
-AccentColor=234,187,117
-AccentColorFromWallpaper=true
+AccentColor=201,169,97
+AccentColorFromWallpaper=false
 BrowserApplication=brave-origin.desktop
 ColorScheme=BlackTyrant
 ColorSchemeHash=113c4f59f21c917aa90d3bd19546ade1041ac8f1
@@ -144,7 +144,7 @@ TerminalService=kitty.desktop
 XftAntialias=true
 XftHintStyle=hintslight
 XftSubPixel=none
-accentColorFromWallpaper=true
+accentColorFromWallpaper=false
 font=JetBrainsMono Nerd Font,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 
 [Icons]
