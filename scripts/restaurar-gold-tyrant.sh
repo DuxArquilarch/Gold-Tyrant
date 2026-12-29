@@ -297,5 +297,13 @@ case "$SNAP/" in "$REPO"/*) die 2 "snapshot dentro do repo." ;; esac
 mkdir -p -- "$SNAP/files" && chmod 700 "$SNAP" && : > "$SNAP/criados.lst" && : > "$SNAP/sobrescritos.lst" || die 1 "não criei snapshot."
 safe_path "$SNAP" >/dev/null 2>&1 || die 1 "snapshot inseguro após criação: $SNAP"
 DRY=0; passada; restart_plasma
+if [[ "$MODE" == apply && -n "$WALL" && -f "$WALL" ]] && (( ! NOPLASMA && ${#FAILS[@]} == 0 )) && command -v plasma-apply-wallpaperimage >/dev/null 2>&1; then
+  wdst="$H/.local/share/wallpapers/${WALL##*/}"
+  mkdir -p -- "${wdst%/*}"; [[ -e "$wdst" || -L "$wdst" ]] || cp -- "$WALL" "$wdst"
+  cmp -s -- "$WALL" "$wdst" || wdst="$WALL"
+  for _i in {1..20}; do pgrep -x plasmashell >/dev/null 2>&1 && break; sleep 0.5; done
+  sleep 5
+  plasma-apply-wallpaperimage "$wdst" || echo "AVISO   wallpaper não aplicado: escolha $wdst no KDE."
+fi
 echo; { relatorio; echo "snapshot: $SNAP"; echo "desfazer: bash $SELF --rollback '$SNAP'"; } | tee "$SNAP/RELATORIO.txt"
 (( ${#FAILS[@]} == 0 )) || exit 1; exit 0
